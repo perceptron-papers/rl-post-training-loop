@@ -1,0 +1,4 @@
+# Pinned dependency set for the base environment.
+# Installed exactly once into base_env/; every episode runs on it.
+more-itertools==10.5.0
+attrs==24.2.0
